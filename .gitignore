@@ -1,3 +1,2 @@
 # Add file and directory types to ignore
 .terraform/
-.terraform.lock.hcl
